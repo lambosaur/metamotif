@@ -2,7 +2,7 @@
 import numpy as np
 import tensorflow as tf
 
-from metamotif.metrics import jsd1m
+from metamotif.legacy.metrics import jsd1m
 
 # %%
 @tf.function()
